@@ -1,5 +1,7 @@
 # Customer Success: Churn and QBRs
 
+By Helix GTM Consulting (https://gtmhelix.com), built by Shashwat Ghosh, Co-Founder and Fractional CMO.
+
 Five Claude skills for B2B customer success managers. They help you decide which accounts are at risk of churn and why, what to show in a QBR, how to onboard a new customer, when to pitch an upsell and how to save a renewal. You give them your notes, a CRM export or a plain conversation; you get a health score, a plan, a review brief or a conversation guide. Built on the GUARD method by Shashwat Ghosh, Helix GTM Consulting.
 
 This plugin runs in Claude Code and Claude Cowork. The same skills are also bundled in the Helix GTM Suite for Gemini CLI and Antigravity: https://github.com/shashwatgtm/helix-gtm-suite
