@@ -26,7 +26,7 @@ b2b-customer-success/
         └── renewal-save-plan/
 ```
 
-Every skill folder carries its own copy of `references/input-rules.md`, `references/cs-metrics-glossary.md` and `references/health-scoring-model.md`, plus one skill-specific reference file. There is no shared references folder at plugin level.
+Every skill folder carries its own copy of `references/input-rules.md`, `references/cs-metrics-glossary.md` and `references/health-scoring-model.md`. Each folder except `account-health-check` also carries one skill-specific reference file. There is no shared references folder at plugin level.
 
 ## Non-Negotiable Rules
 
@@ -42,7 +42,7 @@ Every skill folder carries its own copy of `references/input-rules.md`, `referen
 | Gate | Status | Notes |
 |------|--------|-------|
 | G1: Understand (10+ scenarios) | ✅ | 50+ scenarios across 5 modes |
-| G2: Plan reusable contents | ✅ | 3 shared + 5 skill-specific references |
+| G2: Plan reusable contents | ✅ | 3 shared + 4 skill-specific references |
 | G3: Initialize | ✅ | Full 2-level plugin hierarchy |
 | G4: Build (8 mandatory sections) | ✅ | All 5 SKILL.md files complete; handoff Issues 1-3 resolved (CS JTBD, MCP connector setup, Data Handling rule) |
 | G5: Recursive 5-layer audit | ⬜ | Pending |

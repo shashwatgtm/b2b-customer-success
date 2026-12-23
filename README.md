@@ -40,7 +40,7 @@ The skills work only from what you give them. Where data is missing they write `
 
 ## Privacy
 
-This plugin sends no data to Helix GTM Consulting or anyone else. It contains skill instructions, reference files, one claim ledger script per skill, all run on your computer; no server and no MCP server. Account data you paste into Claude is handled under your own Claude account terms.
+This plugin sends no data to Helix GTM Consulting or anyone else. It contains skill instructions, reference files, all run on your computer; no server and no MCP server. Account data you paste into Claude is handled under your own Claude account terms.
 
 ## Security
 
