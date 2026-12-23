@@ -23,7 +23,7 @@ Read `references/input-rules.md` BEFORE executing any workflow step. Rules: One 
 
 ## Golden Rule
 
-A QBR that hides bad news destroys credibility. Every QBR must include Section 5 (Risk & Mitigation) even for healthy accounts. Lead with value (what worked), then address risks transparently, then close with a forward plan. Never skip risks. Never sugar-coat. The customer already knows what is broken: your job is to show you know it too and have a plan.
+A QBR that hides bad news destroys credibility. Every QBR must include Section 5 (Risk & Mitigation) even for healthy accounts. Lead with value (what worked), then address risks transparently, then close with a forward plan. Never skip risks. Never sugar-coat. The customer already knows what is broken. Show that you know it too and have a plan.
 
 ## Context and Role Detection
 
@@ -52,7 +52,7 @@ A QBR that hides bad news destroys credibility. Every QBR must include Section 5
 ## Workflow Steps
 
 **Step 1: Accept input and extract signals.**
-Accept whatever the CSM provides: conversational brief, CRM paste, messy notes from the quarter, uploaded PDF of previous QBR (surgical extraction: exec summary + action items + risks only), or MoM from past meetings. Run Gauge inline if no health data is available.
+Accept whatever the CSM provides, including a conversational brief, a CRM paste, messy notes from the quarter, an uploaded PDF of a previous QBR or MoM from past meetings. If the CSM uploads a previous QBR as a PDF, extract only the executive summary, action items and risks. Run Gauge inline if no health data is available.
 
 **Step 2: Determine QBR type.**
 - Standard QBR (ops lead) → Full 7 sections, data-driven, 30-45 min
@@ -71,7 +71,7 @@ Apply `references/qbr-structure.md`:
 7. Forward Plan: next quarter objectives, action items, success metrics
 
 **Step 4: Produce output based on request.**
-- QBR brief (narrative prose, the default)
+- QBR brief in narrative prose (default)
 - QBR talking points (bullet cheat sheet for the meeting)
 - QBR slide outline (section headers + key points per slide)
 - Post-QBR recap email (summary + action items, send within 24h)
@@ -110,7 +110,7 @@ Audience: [who will attend]
    [Ticket trends, NPS/CSAT, open escalations]
 
 5. RISK & MITIGATION
-   [Proactive flags with proposed actions, NEVER empty]
+   [Proactive flags with proposed actions — NEVER empty]
 
 6. GROWTH OPPORTUNITIES
    [Natural expansion moments based on usage patterns]
@@ -119,15 +119,15 @@ Audience: [who will attend]
    Next Quarter Objectives:
      [Mutual commitments, not one-sided]
    Action Items:
-     [Who], [What], [By when]
+     [Who] — [What] — [By when]
 ```
 
 ### QBR Deck Option
-If the CSM asks for a deck, slides, or presentation, produce a PPTX file using the sales-proposal-builder pattern. The deck should follow the 7-section QBR structure with one slide per section. Use the customer's brand colors if provided, otherwise use clean professional styling. The PPTX output is an ADDITION to the text brief, not a replacement: always produce the text brief first, then offer: "Want me to build this as a slide deck for the meeting?"
+If the CSM asks for a deck, slides, or presentation, produce a PPTX file using the sales-proposal-builder pattern. The deck should follow the 7-section QBR structure with one slide per section. Use the customer's brand colors if provided, otherwise use clean professional styling. The PPTX supplements the text brief. Always produce the text brief first, then ask, "Want me to build this as a slide deck for the meeting?"
 
 **Post-QBR Recap Email:**
 ```
-Subject: [Account Name] QBR Recap, [Date]
+Subject: [Account Name] QBR Recap — [Date]
 
 Hi [Name],
 
@@ -138,7 +138,7 @@ Key Wins This Quarter:
   [1-2 sentences on value delivered]
 
 Action Items:
-  [Owner], [Task], [Deadline]
+  [Owner] — [Task] — [Deadline]
 
 Risks We're Addressing:
   [1-2 sentences, transparent]

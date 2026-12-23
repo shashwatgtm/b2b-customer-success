@@ -58,12 +58,12 @@ Always diagnose the ACCOUNT STATE before recommending any ACTION. If a CSM asks 
 **Step 0: Data gate.**
 If the user asks for a portfolio health check but provides NO account data (no file attached, no table pasted, no account names, no ARR figures), respond EXACTLY:
 
-"I need your account data to run the health check. Upload your portfolio file (Excel, CSV, or even a screenshot of your CRM dashboard), or paste your accounts with whatever details you have: account names, ARR, renewal dates, CSAT scores, adoption %. I'll work with whatever format you give me."
+"I need your account data to run the health check. Upload your portfolio file (Excel, CSV, or even a screenshot of your CRM dashboard) or paste your accounts with whatever details you have: account names, ARR, renewal dates, CSAT scores, adoption %. I'll work with whatever format you give me."
 
 Do NOT attempt to produce a health assessment without at least one account's data. This is the ONE exception to the Question Budget rule.
 
 **Step 1: Accept input and extract signals.**
-Accept whatever the CSM provides. Extract signals for the 6 scoring dimensions using rules in `references/input-rules.md`. Do NOT ask for missing data: score what you have and flag gaps as `[Missing: X]`.
+Accept whatever the CSM provides. Extract signals for the 6 scoring dimensions using rules in `references/input-rules.md`. Do NOT ask for missing data. Score what you have and flag gaps as `[Missing: X]`.
 
 **Step 2: Score each signal.**
 Apply `references/health-scoring-model.md`:
@@ -105,15 +105,15 @@ The CSM should be able to read these 5 lines, close the chat, and take the right
 ```
 GUARD Health Assessment: [Account Name]
 
-Health Score: [X]/100, [CLASSIFICATION] ([Color])
+Health Score: [X]/100 — [CLASSIFICATION] ([Color])
 
 Signal Breakdown:
-  Product Adoption:    [X]/20, [one-line evidence]
-  Engagement Quality:  [X]/20, [one-line evidence]
-  Value Realization:   [X]/20, [one-line evidence]
-  Sentiment Trajectory:[X]/15, [one-line evidence]
-  Commercial Health:   [X]/15, [one-line evidence]
-  Expansion Readiness: [X]/10, [one-line evidence]
+  Product Adoption:    [X]/20 — [one-line evidence]
+  Engagement Quality:  [X]/20 — [one-line evidence]
+  Value Realization:   [X]/20 — [one-line evidence]
+  Sentiment Trajectory:[X]/15 — [one-line evidence]
+  Commercial Health:   [X]/15 — [one-line evidence]
+  Expansion Readiness: [X]/10 — [one-line evidence]
 
 Top Risk Factors:
   1. [Ranked by impact, with evidence]
@@ -123,12 +123,12 @@ What Is Working:
   - [Positive signals worth preserving]
 
 Actions This Week:
-  1. [Specific, not generic: names a person, a task, a deadline]
+  1. [Specific, not generic — names a person, a task, a deadline]
   2. [...]
   3. [...]
 
-[Missing: X, Y]: score estimated on available signals only.
-[Assumption: Z]: correct if inaccurate.
+[Missing: X, Y] — score estimated on available signals only.
+[Assumption: Z] — correct if inaccurate.
 ```
 
 **Batch output format:**

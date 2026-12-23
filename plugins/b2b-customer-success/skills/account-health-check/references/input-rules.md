@@ -19,7 +19,7 @@ Map headers by meaning, case-insensitive, fuzzy:
 Unrecognized columns: skip silently, note in output.
 
 ## Rule 4: Risk Signal Detection from Natural Language
-Detect these signals in ANY input (CSM does not need to label them):
+Detect the following signals in ANY input, even when the CSM has not labeled them.
 - Champion departure: "left", "departed", "new VP", "contact changed"
 - Engagement decline: "went quiet", "not responding", "ghosting", "skipped QBR"
 - Competitor threat: "evaluating", "looking at alternatives", "competitor", "RFP"

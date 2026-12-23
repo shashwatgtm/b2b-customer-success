@@ -16,7 +16,7 @@ Total score: 0-100. Each signal has a defined weight and scoring rubric.
 
 **Key inputs:** Login frequency, feature breadth (% of entitled features used), feature depth (advanced vs basic usage), usage trend (growing/stable/declining), time-in-product per session.
 
-**When data is missing:** If no product usage data is available, score based on qualitative signals from CSM observations and customer conversations. Flag as "estimated, no telemetry" in the output.
+**When data is missing:** If no product usage data is available, score based on qualitative signals from CSM observations and customer conversations. Flag as "estimated (no telemetry)" in the output.
 
 ### Signal 2: Engagement Quality (0-20 points, weight 20%)
 

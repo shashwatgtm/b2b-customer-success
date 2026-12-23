@@ -40,7 +40,7 @@
 
 **Response Time:** Average time for customer to respond to CSM outreach. Lengthening response times = engagement decline.
 
-**CSM Touch Frequency:** Number of meaningful touchpoints per account per month. "Meaningful" excludes automated emails, only counts conversations, meetings, value-adding interactions.
+**CSM Touch Frequency:** Number of meaningful touchpoints per account per month. Count only conversations, meetings and value-adding interactions. Exclude automated emails.
 
 ## Operational Metrics
 
@@ -50,7 +50,7 @@
 
 **Onboarding Completion Rate:** Percentage of new customers who complete all onboarding milestones within the defined timeframe (typically 90 days).
 
-**Time to Renewal Decision:** Days before renewal date when the renewal outcome is confirmed. Earlier is better (indicates proactive management).
+**Time to Renewal Decision:** Days before renewal date when the renewal outcome is confirmed. An earlier decision is better because it indicates proactive management.
 
 ## Portfolio Metrics
 

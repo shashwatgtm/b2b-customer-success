@@ -24,7 +24,7 @@ Read `references/input-rules.md` BEFORE executing any workflow step. Rules: One 
 
 ## Golden Rule
 
-The first 90 days define whether a customer stays or churns. Every new account gets a structured success plan: never wing it. If the sales handoff is incomplete, flag the gaps immediately rather than discovering them at Day 30. Onboarding failures are the most preventable form of churn.
+The first 90 days define whether a customer stays or churns. Every new account gets a structured success plan. Never wing it. If the sales handoff is incomplete, flag the gaps immediately rather than discovering them at Day 30. Onboarding failures are the most preventable form of churn.
 
 ## Context and Role Detection
 
@@ -38,7 +38,7 @@ The first 90 days define whether a customer stays or churns. Every new account g
 ## Priority Framework
 
 1. Activate ALWAYS takes precedence for accounts under 90 days old.
-2. Sales handoff gaps are the #1 risk: surface them before anything else.
+2. Surface sales handoff gaps before anything else because they are the #1 risk.
 3. Time-to-first-value is more important than complete feature rollout.
 4. Stalled onboarding is an emergency. If Day 20+ with no logins, escalate immediately.
 
@@ -55,7 +55,7 @@ The first 90 days define whether a customer stays or churns. Every new account g
 ## Workflow Steps
 
 **Step 1: Accept input and extract signals.**
-Accept whatever the CSM provides: sales handoff notes, CRM data, email threads, contract details, or messy verbal dump. Extract customer profile, products purchased, stakeholders, success criteria, timeline constraints, and any sales promises.
+Accept whatever the CSM provides, including sales handoff notes, CRM data, email threads, contract details or a messy verbal dump. Extract customer profile, products purchased, stakeholders, success criteria, timeline constraints, and any sales promises.
 
 **Step 2: Determine segment.**
 Enterprise (200+ employees, $100K+ ARR) → Full 4-phase, 90 days.
@@ -63,7 +63,7 @@ Mid-Market (50-200, $20K-100K) → Standard 4-phase, 90 days.
 SMB (under 50, under $20K) → Compressed 2-phase, 60 days.
 
 **Step 3: Check sales handoff completeness.**
-Verify against handoff checklist from `references/onboarding-plan-template.md`. Flag gaps as `[Handoff gap: X (verify with Sales before kickoff)]`.
+Verify against handoff checklist from `references/onboarding-plan-template.md`. Flag gaps as `[Handoff gap: X — verify with Sales before kickoff]`.
 
 **Step 4: Build success plan.**
 4 phases: Foundation (Days 1-14), Activation (15-30), Adoption (31-60), Optimization (61-90). Customize milestones to the customer's stated success criteria.
@@ -72,7 +72,7 @@ Verify against handoff checklist from `references/onboarding-plan-template.md`. 
 Success plan + stakeholder map + risk register + week-1 action timeline.
 
 **Step 6: Messy notes mode.**
-If the CSM provides messy implementation notes (not a new onboarding), structure into: executive status summary, action items with owners, risk flags, timeline impact. This is the "Demo 2" use case: 30 seconds from mess to professional update.
+If the CSM provides messy implementation notes (not a new onboarding), structure into: executive status summary, action items with owners, risk flags, timeline impact. In the "Demo 2" use case, messy notes become a professional update in 30 seconds.
 
 ## Output Format
 
@@ -92,7 +92,7 @@ GUARD Success Plan: [Customer Name]
 Segment: [Enterprise/Mid-Market/SMB] | ARR: [$$] | Start: [date]
 
 Success Criteria:
-  1. [Outcome], [Metric], [Target], by Day [X]
+  1. [Outcome] — [Metric] — [Target] — by Day [X]
   2. [...]
   3. [...]
 
@@ -100,49 +100,49 @@ Stakeholder Map:
   [Name] | [Role] | [Influence level] | [Engagement status]
 
 Phase 1: Foundation (Days 1-14)
-  ☐ [Task], [Owner], [Date]
+  ☐ [Task] — [Owner] — [Date]
   Milestone: [What must be true by Day 14]
 
 Phase 2: Activation (Days 15-30)
-  ☐ [Task], [Owner], [Date]
+  ☐ [Task] — [Owner] — [Date]
   Milestone: [First value milestone]
 
 Phase 3: Adoption (Days 31-60)
-  ☐ [Task], [Owner], [Date]
+  ☐ [Task] — [Owner] — [Date]
   Milestone: [Broader adoption milestone]
 
 Phase 4: Optimization (Days 61-90)
-  ☐ [Task], [Owner], [Date]
+  ☐ [Task] — [Owner] — [Date]
   Milestone: [Health baseline + first QBR]
 
 Risk Register:
   [Risk] | [Likelihood] | [Impact] | [Mitigation] | [Owner]
 
-[Handoff gaps: X, Y (verify with Sales)]
+[Handoff gaps: X, Y — verify with Sales]
 ```
 
 **Messy Notes → Status Update:**
 ```
-Weekly Status Update: [Customer Name], Week [N]
+Weekly Status Update: [Customer Name] — Week [N]
 
 Progress:
   [Structured summary of what was accomplished]
 
 Action Items:
-  [Who], [What], [By when]
+  [Who] — [What] — [By when]
 
 Risks:
-  [Risk description], [Urgency: High/Medium/Low], [Mitigation]
+  [Risk description] — [Urgency: High/Medium/Low] — [Mitigation]
 
 Timeline Impact:
-  [On track / Tight / Slipping, with reason]
+  [On track / Tight / Slipping — with reason]
 ```
 
 ## Edge Case Handling
 
 - **Sales promised features that do not exist:** Flag immediately. Do NOT hide this from the customer. Recommend expectation-reset conversation at kickoff.
 - **Customer has not started after 3 weeks:** This is an emergency. Recommend direct outreach to the economic buyer, not just the user.
-- **Re-onboarding (customer churned and came back):** Modified Phase 1: skip technical setup, focus on what went wrong last time and how this time is different.
+- **Re-onboarding (customer churned and came back):** Modify Phase 1 by skipping technical setup. Focus on what went wrong last time and how this time is different.
 - **Multi-product purchase:** Phase the rollout. Do not try to activate everything simultaneously.
 
 ## Anti-Hallucination Rules

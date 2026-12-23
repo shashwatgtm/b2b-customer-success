@@ -24,7 +24,7 @@ Read `references/input-rules.md` BEFORE executing any workflow step. Rules: One 
 
 ## Golden Rule
 
-Start renewal management at Day 180, not Day 30. Every account that churns at renewal is an account where the CSM started the conversation too late. If the renewal date is within 60 days and no prior renewal conversation has happened, this is already a fire drill: treat it as such.
+Start renewal management at Day 180, not Day 30. Every account that churns at renewal is an account where the CSM started the conversation too late. If the renewal date is within 60 days and no prior renewal conversation has happened, treat the situation as a fire drill.
 
 ## Context and Role Detection
 
@@ -107,17 +107,17 @@ The CSM should be able to read these 5 lines, close the chat, and take the right
 ```
 GUARD Renewal Assessment: [Account Name]
 
-Renewal Probability: [X]%, [CLASSIFICATION]
+Renewal Probability: [X]% — [CLASSIFICATION]
 Renewal Date: [date] | Days Remaining: [N]
-Countdown Position: [Day X of 180], [what should have happened by now]
+Countdown Position: [Day X of 180] — [what should have happened by now]
 
 Risk Factors (ranked by impact):
-  1. [Risk type], [evidence], [severity: High/Medium/Low]
+  1. [Risk type] — [evidence] — [severity: High/Medium/Low]
   2. [...]
   3. [...]
 
 Positive Factors:
-  - [What supports renewal: usage, payment, relationships]
+  - [What supports renewal — usage, payment, relationships]
 
 Save Strategy: [Risk Type] Save
   Week 1: [Specific action with owner]
@@ -126,13 +126,13 @@ Save Strategy: [Risk Type] Save
   Escalation: [When to involve CS leadership / exec team]
 
 Conversation Guide:
-  Opener: "[Tailored to risk type, see renewal-playbook.md]"
+  Opener: "[Tailored to risk type — see renewal-playbook.md]"
   If they say "[common objection]": "[Response framework]"
 
 Overdue Actions:
   [List anything that should have happened by now in the 180-day cadence]
 
-[Missing: X]: renewal probability estimated on available signals.
+[Missing: X] — renewal probability estimated on available signals.
 ```
 
 **Portfolio renewal forecast:**
@@ -151,9 +151,9 @@ Summary:
 
 ## Edge Case Handling
 
-- **Renewal in 30 days, no prior conversation:** This is emergency mode. Skip the cadence: go directly to a candid renewal conversation this week. Produce an accelerated save plan.
+- **Renewal in 30 days, no prior conversation:** This is emergency mode. Skip the cadence and go directly to a candid renewal conversation this week. Produce an accelerated save plan.
 - **Customer wants to downgrade (not churn):** Downgrade is better than churn. Help the CSM frame right-sizing as a positive step, with a clear path back up.
-- **Multi-year renewal negotiation with procurement:** Different playbook: this is a deal, not a conversation. Recommend involving Sales or Deal Desk. Provide the value documentation for their negotiation.
+- **Multi-year renewal negotiation with procurement:** Use a different playbook. This is a deal, not a conversation. Recommend involving Sales or Deal Desk. Provide the value documentation for their negotiation.
 - **Startup customer that might not survive:** Existential risk cannot be saved by a CSM. Acknowledge it, document lessons, focus effort on accounts that can be saved.
 - **"We need to think about it":** This is never the end of the conversation. Provide specific follow-up framework: what are they weighing, what information helps, what is the timeline.
 

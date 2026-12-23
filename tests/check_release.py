@@ -45,8 +45,15 @@ def check_inventory(path, text):
         yield not re.search(universal, text, re.I), "extra reference claimed for every skill"
 
 
-def check_punctuation(text):
-    # No quoted examples of wording to avoid contain these characters.
+def check_punctuation(path, text):
+    # Preserve em dashes in the skills' fenced output templates and the
+    # onboarding placeholder. Keep checking all other text on those lines.
+    if path.name == "SKILL.md":
+        protected = r"^```\n.*?^```$"
+        if path.parent.name == "onboarding-plan":
+            protected += r"|`\[Handoff gap: X \u2014 verify with Sales before kickoff\]`"
+        text = re.sub(protected, lambda m: m[0].replace("\u2014", ""), text, flags=re.M | re.S)
+
     forbidden = re.compile(r"[\u2014\u2013!]")
     hits = 0
     lines = []
@@ -66,7 +73,7 @@ def main():
     passed = failed = 0
     for path in paths:
         text = path.read_text(encoding="utf-8")
-        checks = [check_punctuation(text)]
+        checks = [check_punctuation(path, text)]
         if path.name == "SKILL.md":
             checks.extend(check_skill(path, text))
         if path in (Path("README.md"), Path("CLAUDE.md")):

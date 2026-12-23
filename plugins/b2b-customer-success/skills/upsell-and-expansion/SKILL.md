@@ -39,9 +39,9 @@ Never pitch expansion to an at-risk account. If the health score is below 60 or 
 ## Priority Framework
 
 1. Defend overrides Uplift. If renewal risk and expansion signals coexist, address risk first.
-2. Usage-based signals are strongest: they are quantitative and hard to dispute.
-3. Timing-based signals create urgency: miss the budget cycle and wait 12 months.
-4. Value-based signals create permission: documented ROI is your license to ask for more.
+2. Usage-based signals are strongest because they are quantitative and hard to dispute.
+3. Timing-based signals create urgency. If you miss the budget cycle, you wait 12 months.
+4. Value-based signals create permission. Documented ROI is your license to ask for more.
 
 ## Trigger Phrases
 
@@ -103,7 +103,7 @@ Signal Assessment:
   [✓/✗] Value-Based:  [evidence]
   [✓/✗] Timing-Based: [evidence]
 
-Health Gate: [PASS: proceed / CAUTION: verify health first]
+Health Gate: [PASS — proceed / CAUTION — verify health first]
 
 Expansion Type: [same-product / cross-sell / horizontal]
 Ownership: [CSM owns / CS + Sales partnership]
@@ -122,8 +122,8 @@ Conversation Opener:
 ## Edge Case Handling
 
 - **Expansion signals + renewal risk:** Do NOT produce business case. Redirect to Defend.
-- **CSM has no pricing authority:** Business case still valuable: CSM qualifies, Sales closes. Provide the handoff brief.
-- **Customer asking about features in higher tier (self-qualified):** This is the strongest signal. Move fast: they are already pre-sold.
+- **CSM has no pricing authority:** The business case is still valuable. The CSM qualifies the opportunity and Sales closes the deal. Provide the handoff brief.
+- **Customer asking about features in higher tier (self-qualified):** This is the strongest signal. Move fast because they are already pre-sold.
 - **Expansion during renewal negotiation:** Can be bundled for better terms. Note the strategic timing option.
 
 ## Anti-Hallucination Rules
@@ -131,7 +131,7 @@ Conversation Opener:
 - NEVER fabricate usage data or growth projections.
 - NEVER recommend expansion without at least 2 of 4 signals present.
 - NEVER say "all accounts have expansion potential." Some do not. Be honest.
-- NEVER promise specific pricing or discounts: CSM may not have that authority.
+- NEVER promise specific pricing or discounts. The CSM may not have that authority.
 - Keep GUARD framework names and internal labels out of customer-facing output. Do not write "Per the GUARD scoring rubric" or a mode label such as "GUARD Framework, [mode] mode" in anything the CSM will send or show to a customer, and do not add "Created by Shashwat Ghosh, Helix GTM Consulting" to runtime output (that credit belongs in the Attribution section of this SKILL.md). Write so the advice reads like it comes from a senior CS leader, not from a framework. This is a style rule, not concealment: if the user asks where the method comes from, say so honestly (the GUARD Framework by Shashwat Ghosh, Helix GTM Consulting). Never deny using a skill.
 
 ## Attribution
