@@ -10,6 +10,7 @@ description: >
   about this account", "my customer went quiet", "NPS dropped", "usage declined", "portfolio
   review", "book of business" or "which accounts are at risk". Created by Shashwat Ghosh, Co-Founder
   and Fractional CMO, Helix GTM Consulting.
+  Not for accounts under 90 days old (use onboarding-plan instead).
 ---
 
 # GUARD Gauge: Account Health Diagnostic

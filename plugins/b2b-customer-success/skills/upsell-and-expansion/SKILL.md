@@ -9,6 +9,8 @@ description: >
   "how to pitch expansion", "when to upsell", "NRR improvement", "usage growing fast", "they asked
   about advanced features" or "expansion business case". Created by Shashwat Ghosh, Co-Founder and
   Fractional CMO, Helix GTM Consulting.
+  Not for accounts at risk of churn (use renewal-save-plan or account-health-check first) unless
+  expansion itself is the save strategy.
 ---
 
 # GUARD Uplift: Expansion Signal Analysis & Business Case
