@@ -3,7 +3,7 @@
 ## Rule 1: One Dump, One Output
 The CSM pastes or uploads everything they have in ONE message. The skill normalizes. Accept: conversational dump, messy notes, Slack pastes, CRM tables (any headers), PDFs (surgical extraction of 4-8 key slides), screenshots, voice-to-text, or any combination.
 
-## Rule 2: Question Budget — Maximum 2
+## Rule 2: Question Budget (Maximum 2)
 Only ask if you cannot produce ANY output. Valid questions: "Which account?" / "Health check, QBR prep, renewal, expansion, or onboarding?" / "What do these columns represent?" Everything else → assume and flag with [Missing: X] or [Assumption: Y].
 
 ## Rule 3: Column Mapping (for CRM/spreadsheet tables)
@@ -19,7 +19,7 @@ Map headers by meaning, case-insensitive, fuzzy:
 Unrecognized columns: skip silently, note in output.
 
 ## Rule 4: Risk Signal Detection from Natural Language
-Detect these signals in ANY input — CSM does not need to label them:
+Detect these signals in ANY input (CSM does not need to label them):
 - Champion departure: "left", "departed", "new VP", "contact changed"
 - Engagement decline: "went quiet", "not responding", "ghosting", "skipped QBR"
 - Competitor threat: "evaluating", "looking at alternatives", "competitor", "RFP"

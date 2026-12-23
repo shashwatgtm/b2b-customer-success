@@ -1,4 +1,4 @@
-# GUARD Renewal Playbook — Defend Mode Reference
+# GUARD Renewal Playbook: Defend Mode Reference
 
 ## 180-Day Countdown Cadence
 
@@ -13,13 +13,13 @@
 - Confirm executive sponsor is still engaged and supportive
 - If champion changed: initiate relationship with replacement within 2 weeks
 - Begin building the business case for renewal (value documentation)
-- Confirm budget cycle timing — does this renewal align with their fiscal year?
+- Confirm budget cycle timing (does this renewal align with their fiscal year?)
 - If multi-year: begin early negotiation exploration
 
 ### Day 90: Formal Renewal Conversation
 - Present value recap (use Review mode QBR structure, Sections 1-2)
 - Discuss forward plan and next-year objectives
-- Surface any concerns proactively — do not wait for them to raise issues
+- Surface any concerns proactively: do not wait for them to raise issues
 - Confirm commercial terms are acceptable
 - If at-risk: activate save strategy (see Save Playbook below)
 
@@ -77,7 +77,7 @@ Each factor contributes to the overall renewal probability:
 **Champion Departure Save**
 - Immediately identify the new decision-maker
 - Request introduction from departing champion (if possible)
-- Prepare a "new stakeholder brief" — what has been achieved, what is planned
+- Prepare a "new stakeholder brief": what has been achieved, what is planned
 - Offer a "success reset" meeting: re-establish goals with the new stakeholder
 - Timeline: new relationship must be established within 30 days of departure
 
@@ -86,7 +86,7 @@ Each factor contributes to the overall renewal probability:
 - Build a competitive comparison focused on switching costs and risk
 - Offer a "stay incentive" if commercially viable (extended terms, additional value)
 - Bring in exec sponsor or founder for a strategic conversation
-- Never badmouth the competitor — focus on your unique value
+- Never badmouth the competitor: focus on your unique value
 
 **Value Perception Save**
 - Run a value audit: document every outcome achieved (they may have forgotten)
@@ -117,7 +117,7 @@ Each factor contributes to the overall renewal probability:
 "I know there have been some challenges over the past quarter and I want to address those directly. Before we discuss renewal, I want to understand where things stand from your perspective and what we need to fix..."
 
 ### Asking About Competitive Evaluation
-"Are you looking at other options? I ask because I want to make sure we are giving you the best comparison to work with — and if there are gaps, I'd rather address them now than find out after a decision has been made."
+"Are you looking at other options? I ask because I want to make sure we are giving you the best comparison to work with, and if there are gaps, I'd rather address them now than find out after a decision has been made."
 
 ### Handling "We Need to Think About It"
 "Completely understand. Can I ask what specifically you are weighing? I may be able to provide information that helps the decision. And is there a timeline I should be aware of?"

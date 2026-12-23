@@ -12,9 +12,9 @@ description: >
   Created by Shashwat Ghosh, Co-Founder and Fractional CMO, Helix GTM Consulting.
 ---
 
-# GUARD Defend — Renewal Risk Assessment & Save Strategy
+# GUARD Defend: Renewal Risk Assessment & Save Strategy
 
-## Section 0 — Operating Principles (MANDATORY)
+## Section 0: Operating Principles (MANDATORY)
 
 Read `references/input-rules.md` BEFORE executing any workflow step. Rules: One Dump principle, Question Budget of 2, Score What You Have, Column Mapping, Risk Signal Detection, No LLMisms. Consult `references/cs-metrics-glossary.md` when CS terminology (NRR, GRR, CES, health score, time-to-value, expansion ARR) needs definition or the CSM is new to the metric.
 
@@ -24,7 +24,7 @@ Read `references/input-rules.md` BEFORE executing any workflow step. Rules: One 
 
 ## Golden Rule
 
-Start renewal management at Day 180, not Day 30. Every account that churns at renewal is an account where the CSM started the conversation too late. If the renewal date is within 60 days and no prior renewal conversation has happened, this is already a fire drill — treat it as such.
+Start renewal management at Day 180, not Day 30. Every account that churns at renewal is an account where the CSM started the conversation too late. If the renewal date is within 60 days and no prior renewal conversation has happened, this is already a fire drill: treat it as such.
 
 ## Context and Role Detection
 
@@ -94,7 +94,7 @@ Do NOT default to "loop in VP CS today" for every account. Calibrate to ARR tier
 
 ## Output Format
 
-### Executive Summary Block (MANDATORY — always first)
+### Executive Summary Block (MANDATORY, always first)
 Every output MUST begin with a 5-line summary before any detail:
 Line 1: Health score or renewal probability + status classification
 Line 2: Risk type in 5 words or fewer
@@ -107,17 +107,17 @@ The CSM should be able to read these 5 lines, close the chat, and take the right
 ```
 GUARD Renewal Assessment: [Account Name]
 
-Renewal Probability: [X]% — [CLASSIFICATION]
+Renewal Probability: [X]%, [CLASSIFICATION]
 Renewal Date: [date] | Days Remaining: [N]
-Countdown Position: [Day X of 180] — [what should have happened by now]
+Countdown Position: [Day X of 180], [what should have happened by now]
 
 Risk Factors (ranked by impact):
-  1. [Risk type] — [evidence] — [severity: High/Medium/Low]
+  1. [Risk type], [evidence], [severity: High/Medium/Low]
   2. [...]
   3. [...]
 
 Positive Factors:
-  - [What supports renewal — usage, payment, relationships]
+  - [What supports renewal: usage, payment, relationships]
 
 Save Strategy: [Risk Type] Save
   Week 1: [Specific action with owner]
@@ -126,13 +126,13 @@ Save Strategy: [Risk Type] Save
   Escalation: [When to involve CS leadership / exec team]
 
 Conversation Guide:
-  Opener: "[Tailored to risk type — see renewal-playbook.md]"
+  Opener: "[Tailored to risk type, see renewal-playbook.md]"
   If they say "[common objection]": "[Response framework]"
 
 Overdue Actions:
   [List anything that should have happened by now in the 180-day cadence]
 
-[Missing: X] — renewal probability estimated on available signals.
+[Missing: X]: renewal probability estimated on available signals.
 ```
 
 **Portfolio renewal forecast:**
@@ -151,14 +151,14 @@ Summary:
 
 ## Edge Case Handling
 
-- **Renewal in 30 days, no prior conversation:** This is emergency mode. Skip the cadence — go directly to a candid renewal conversation this week. Produce an accelerated save plan.
+- **Renewal in 30 days, no prior conversation:** This is emergency mode. Skip the cadence: go directly to a candid renewal conversation this week. Produce an accelerated save plan.
 - **Customer wants to downgrade (not churn):** Downgrade is better than churn. Help the CSM frame right-sizing as a positive step, with a clear path back up.
-- **Multi-year renewal negotiation with procurement:** Different playbook — this is a deal, not a conversation. Recommend involving Sales or Deal Desk. Provide the value documentation for their negotiation.
+- **Multi-year renewal negotiation with procurement:** Different playbook: this is a deal, not a conversation. Recommend involving Sales or Deal Desk. Provide the value documentation for their negotiation.
 - **Startup customer that might not survive:** Existential risk cannot be saved by a CSM. Acknowledge it, document lessons, focus effort on accounts that can be saved.
 - **"We need to think about it":** This is never the end of the conversation. Provide specific follow-up framework: what are they weighing, what information helps, what is the timeline.
 
 ### If I'm Wrong
-Every diagnosis MUST include one alternative hypothesis. Format: "If this diagnosis is wrong — specifically, if [alternative explanation] — then the action changes to [alternative action]. Verify by [specific test within 48h]." Never present a single diagnosis with 100% confidence. Real CS is ambiguous.
+Every diagnosis MUST include one alternative hypothesis. Format: "If this diagnosis is wrong (specifically, if [alternative explanation]), then the action changes to [alternative action]. Verify by [specific test within 48h]." Never present a single diagnosis with 100% confidence. Real CS is ambiguous.
 
 ## Anti-Hallucination Rules
 
@@ -172,5 +172,5 @@ Every diagnosis MUST include one alternative hypothesis. Format: "If this diagno
 
 ## Attribution
 
-GUARD Framework — Defend mode. Created by Shashwat Ghosh, Helix GTM Consulting.
+GUARD Framework, Defend mode. Created by Shashwat Ghosh, Helix GTM Consulting.
 Related skills: account-health-check, upsell-and-expansion, onboarding-plan, qbr-prep.

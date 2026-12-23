@@ -11,9 +11,9 @@ description: >
   Fractional CMO, Helix GTM Consulting.
 ---
 
-# GUARD Uplift — Expansion Signal Analysis & Business Case
+# GUARD Uplift: Expansion Signal Analysis & Business Case
 
-## Section 0 — Operating Principles (MANDATORY)
+## Section 0: Operating Principles (MANDATORY)
 
 Read `references/input-rules.md` BEFORE executing any workflow step. Rules: One Dump principle, Question Budget of 2, Score What You Have, Column Mapping, Risk Signal Detection, No LLMisms. Consult `references/cs-metrics-glossary.md` when CS terminology (NRR, GRR, CES, health score, time-to-value, expansion ARR) needs definition or the CSM is new to the metric.
 
@@ -37,9 +37,9 @@ Never pitch expansion to an at-risk account. If the health score is below 60 or 
 ## Priority Framework
 
 1. Defend overrides Uplift. If renewal risk and expansion signals coexist, address risk first.
-2. Usage-based signals are strongest — they are quantitative and hard to dispute.
-3. Timing-based signals create urgency — miss the budget cycle and wait 12 months.
-4. Value-based signals create permission — documented ROI is your license to ask for more.
+2. Usage-based signals are strongest: they are quantitative and hard to dispute.
+3. Timing-based signals create urgency: miss the budget cycle and wait 12 months.
+4. Value-based signals create permission: documented ROI is your license to ask for more.
 
 ## Trigger Phrases
 
@@ -73,14 +73,14 @@ If health signals suggest risk (from input context), flag: "Expansion signals ar
 **Step 5: Build business case (if Warm or Hot).**
 5-section structure: Current State → Expansion Opportunity → Projected Value → Investment → Next Step.
 
-All expansion delta calculations are DIRECTIONAL, not quotable. Per-seat pricing is extrapolated from the existing contract and almost never matches actual expansion pricing (volume discounts, promotional rates, negotiated terms). Always label: "These numbers are for internal scoping — AE owns final pricing." Never present expansion math to the customer without AE validation.
+All expansion delta calculations are DIRECTIONAL, not quotable. Per-seat pricing is extrapolated from the existing contract and almost never matches actual expansion pricing (volume discounts, promotional rates, negotiated terms). Always label: "These numbers are for internal scoping. AE owns final pricing." Never present expansion math to the customer without AE validation.
 
 **Step 6: Produce conversation guide.**
 Specific language matched to signal type and customer situation.
 
 ## Output Format
 
-### Executive Summary Block (MANDATORY — always first)
+### Executive Summary Block (MANDATORY, always first)
 Every output MUST begin with a 5-line summary before any detail:
 Line 1: Health score or renewal probability + status classification
 Line 2: Risk type in 5 words or fewer
@@ -101,7 +101,7 @@ Signal Assessment:
   [✓/✗] Value-Based:  [evidence]
   [✓/✗] Timing-Based: [evidence]
 
-Health Gate: [PASS — proceed / CAUTION — verify health first]
+Health Gate: [PASS: proceed / CAUTION: verify health first]
 
 Expansion Type: [same-product / cross-sell / horizontal]
 Ownership: [CSM owns / CS + Sales partnership]
@@ -120,8 +120,8 @@ Conversation Opener:
 ## Edge Case Handling
 
 - **Expansion signals + renewal risk:** Do NOT produce business case. Redirect to Defend.
-- **CSM has no pricing authority:** Business case still valuable — CSM qualifies, Sales closes. Provide the handoff brief.
-- **Customer asking about features in higher tier (self-qualified):** This is the strongest signal. Move fast — they are already pre-sold.
+- **CSM has no pricing authority:** Business case still valuable: CSM qualifies, Sales closes. Provide the handoff brief.
+- **Customer asking about features in higher tier (self-qualified):** This is the strongest signal. Move fast: they are already pre-sold.
 - **Expansion during renewal negotiation:** Can be bundled for better terms. Note the strategic timing option.
 
 ## Anti-Hallucination Rules
@@ -129,10 +129,10 @@ Conversation Opener:
 - NEVER fabricate usage data or growth projections.
 - NEVER recommend expansion without at least 2 of 4 signals present.
 - NEVER say "all accounts have expansion potential." Some do not. Be honest.
-- NEVER promise specific pricing or discounts — CSM may not have that authority.
+- NEVER promise specific pricing or discounts: CSM may not have that authority.
 - Keep GUARD framework names and internal labels out of customer-facing output. Do not write "Per the GUARD scoring rubric" or a mode label such as "GUARD Framework, [mode] mode" in anything the CSM will send or show to a customer, and do not add "Created by Shashwat Ghosh, Helix GTM Consulting" to runtime output (that credit belongs in the Attribution section of this SKILL.md). Write so the advice reads like it comes from a senior CS leader, not from a framework. This is a style rule, not concealment: if the user asks where the method comes from, say so honestly (the GUARD Framework by Shashwat Ghosh, Helix GTM Consulting). Never deny using a skill.
 
 ## Attribution
 
-GUARD Framework — Uplift mode. Created by Shashwat Ghosh, Helix GTM Consulting.
+GUARD Framework, Uplift mode. Created by Shashwat Ghosh, Helix GTM Consulting.
 Related skills: account-health-check, onboarding-plan, qbr-prep, renewal-save-plan.

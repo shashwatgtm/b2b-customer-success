@@ -1,4 +1,4 @@
-# CLAUDE.md — B2B Customer Success Skills (GUARD Framework)
+# CLAUDE.md: B2B Customer Success Skills (GUARD Framework)
 
 ## What This Is
 
@@ -30,7 +30,7 @@ Every skill folder carries its own copy of `references/input-rules.md`, `referen
 
 ## Non-Negotiable Rules
 
-- Never fabricate data — use `[Missing: X]` and `[Assumption: Y]` flags
+- Never fabricate data: use `[Missing: X]` and `[Assumption: Y]` flags
 - Question Budget: maximum 2 clarifying questions per skill invocation
 - plugin.json carries the directory listing fields: name, displayName, version, description, author, homepage, documentationUrl, supportUrl, privacyPolicyUrl, termsOfServiceUrl, repository, license, keywords (owner approved, 4 Oct 2026)
 - marketplace.json plugin entries carry: name, source, displayName, description
@@ -52,8 +52,8 @@ Every skill folder carries its own copy of `references/input-rules.md`, `referen
 
 ## Data Handling
 
-- At runtime, users MUST feed real customer data — real account names, real ARR, real NPS scores. The skill cannot function without real data.
-- SKILL.md examples use descriptive patterns (e.g. "mid-market HR tech, $95K ARR, 200 employees") — never fictional company names, never fabricated metrics.
+- At runtime, users MUST feed real customer data: real account names, real ARR, real NPS scores. The skill cannot function without real data.
+- SKILL.md examples use descriptive patterns (e.g. "mid-market HR tech, $95K ARR, 200 employees"), never fictional company names, never fabricated metrics.
 - The skill processes real data in-conversation only. It does not persist, store, or log customer data beyond the active session.
 - Never commit real customer data to SKILL.md files, reference files, or any file pushed to GitHub.
 - No API keys, tokens, or credentials in any file.

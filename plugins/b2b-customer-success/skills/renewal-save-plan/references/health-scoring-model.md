@@ -1,4 +1,4 @@
-# GUARD Health Scoring Model — Gauge Mode Reference
+# GUARD Health Scoring Model: Gauge Mode Reference
 
 ## 6-Signal Weighted Diagnostic
 
@@ -16,7 +16,7 @@ Total score: 0-100. Each signal has a defined weight and scoring rubric.
 
 **Key inputs:** Login frequency, feature breadth (% of entitled features used), feature depth (advanced vs basic usage), usage trend (growing/stable/declining), time-in-product per session.
 
-**When data is missing:** If no product usage data is available, score based on qualitative signals from CSM observations and customer conversations. Flag as "estimated — no telemetry" in the output.
+**When data is missing:** If no product usage data is available, score based on qualitative signals from CSM observations and customer conversations. Flag as "estimated, no telemetry" in the output.
 
 ### Signal 2: Engagement Quality (0-20 points, weight 20%)
 
@@ -76,8 +76,8 @@ Total score: 0-100. Each signal has a defined weight and scoring rubric.
 |-------|----------|
 | 9-10 | Customer actively asking about additional products/features, new departments exploring, growing headcount, requesting pricing for expansion |
 | 7-8 | Positive signals (new use cases mentioned, org growing), but no active expansion conversation |
-| 5-6 | Neutral — no expansion signals but no contraction signals either |
-| 3-4 | Contraction signals — reducing seats, consolidating tools, cost-cutting initiatives |
+| 5-6 | Neutral: no expansion signals but no contraction signals either |
+| 3-4 | Contraction signals: reducing seats, consolidating tools, cost-cutting initiatives |
 | 0-2 | Active downsizing, budget cuts announced, RFP for replacement, competitor POC running |
 
 **Key inputs:** Expansion conversations, new department interest, headcount changes, usage approaching plan limits, feature requests for advanced capabilities.

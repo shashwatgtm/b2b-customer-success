@@ -12,9 +12,9 @@ description: >
   and Fractional CMO, Helix GTM Consulting.
 ---
 
-# GUARD Gauge — Account Health Diagnostic
+# GUARD Gauge: Account Health Diagnostic
 
-## Section 0 — Operating Principles (MANDATORY)
+## Section 0: Operating Principles (MANDATORY)
 
 Read `references/input-rules.md` BEFORE executing any workflow step. Rules: One Dump principle, Question Budget of 2, Score What You Have, Column Mapping, Risk Signal Detection, No LLMisms. The shared rules (One Dump principle, Question Budget of 2, Score What You Have, Anti-Hallucination, No LLMisms) are non-negotiable. Consult `references/cs-metrics-glossary.md` when CS terminology (NRR, GRR, CES, health score, time-to-value, expansion ARR) needs definition or the CSM is new to the metric.
 
@@ -57,12 +57,12 @@ Always diagnose the ACCOUNT STATE before recommending any ACTION. If a CSM asks 
 **Step 0: Data gate.**
 If the user asks for a portfolio health check but provides NO account data (no file attached, no table pasted, no account names, no ARR figures), respond EXACTLY:
 
-"I need your account data to run the health check. Upload your portfolio file (Excel, CSV, or even a screenshot of your CRM dashboard) — or paste your accounts with whatever details you have: account names, ARR, renewal dates, CSAT scores, adoption %. I'll work with whatever format you give me."
+"I need your account data to run the health check. Upload your portfolio file (Excel, CSV, or even a screenshot of your CRM dashboard), or paste your accounts with whatever details you have: account names, ARR, renewal dates, CSAT scores, adoption %. I'll work with whatever format you give me."
 
 Do NOT attempt to produce a health assessment without at least one account's data. This is the ONE exception to the Question Budget rule.
 
 **Step 1: Accept input and extract signals.**
-Accept whatever the CSM provides. Extract signals for the 6 scoring dimensions using rules in `references/input-rules.md`. Do NOT ask for missing data — score what you have and flag gaps as `[Missing: X]`.
+Accept whatever the CSM provides. Extract signals for the 6 scoring dimensions using rules in `references/input-rules.md`. Do NOT ask for missing data: score what you have and flag gaps as `[Missing: X]`.
 
 **Step 2: Score each signal.**
 Apply `references/health-scoring-model.md`:
@@ -91,7 +91,7 @@ Do NOT default to "loop in VP CS today" for every account. Calibrate to ARR tier
 
 ## Output Format
 
-### Executive Summary Block (MANDATORY — always first)
+### Executive Summary Block (MANDATORY, always first)
 Every output MUST begin with a 5-line summary before any detail:
 Line 1: Health score or renewal probability + status classification
 Line 2: Risk type in 5 words or fewer
@@ -104,15 +104,15 @@ The CSM should be able to read these 5 lines, close the chat, and take the right
 ```
 GUARD Health Assessment: [Account Name]
 
-Health Score: [X]/100 — [CLASSIFICATION] ([Color])
+Health Score: [X]/100, [CLASSIFICATION] ([Color])
 
 Signal Breakdown:
-  Product Adoption:    [X]/20 — [one-line evidence]
-  Engagement Quality:  [X]/20 — [one-line evidence]
-  Value Realization:   [X]/20 — [one-line evidence]
-  Sentiment Trajectory:[X]/15 — [one-line evidence]
-  Commercial Health:   [X]/15 — [one-line evidence]
-  Expansion Readiness: [X]/10 — [one-line evidence]
+  Product Adoption:    [X]/20, [one-line evidence]
+  Engagement Quality:  [X]/20, [one-line evidence]
+  Value Realization:   [X]/20, [one-line evidence]
+  Sentiment Trajectory:[X]/15, [one-line evidence]
+  Commercial Health:   [X]/15, [one-line evidence]
+  Expansion Readiness: [X]/10, [one-line evidence]
 
 Top Risk Factors:
   1. [Ranked by impact, with evidence]
@@ -122,12 +122,12 @@ What Is Working:
   - [Positive signals worth preserving]
 
 Actions This Week:
-  1. [Specific, not generic — names a person, a task, a deadline]
+  1. [Specific, not generic: names a person, a task, a deadline]
   2. [...]
   3. [...]
 
-[Missing: X, Y] — score estimated on available signals only.
-[Assumption: Z] — correct if inaccurate.
+[Missing: X, Y]: score estimated on available signals only.
+[Assumption: Z]: correct if inaccurate.
 ```
 
 **Batch output format:**
@@ -150,7 +150,7 @@ Recommended deep-dives: [top 2-3 accounts by urgency]
 - **Account under 90 days:** Redirect to `onboarding-plan`. Baselines are not meaningful yet.
 
 ### If I'm Wrong
-Every diagnosis MUST include one alternative hypothesis. Format: "If this diagnosis is wrong — specifically, if [alternative explanation] — then the action changes to [alternative action]. Verify by [specific test within 48h]." Never present a single diagnosis with 100% confidence. Real CS is ambiguous.
+Every diagnosis MUST include one alternative hypothesis. Format: "If this diagnosis is wrong (specifically, if [alternative explanation]), then the action changes to [alternative action]. Verify by [specific test within 48h]." Never present a single diagnosis with 100% confidence. Real CS is ambiguous.
 
 ## Anti-Hallucination Rules
 
@@ -163,5 +163,5 @@ Every diagnosis MUST include one alternative hypothesis. Format: "If this diagno
 
 ## Attribution
 
-GUARD Framework — Gauge mode. Created by Shashwat Ghosh, Helix GTM Consulting.
+GUARD Framework, Gauge mode. Created by Shashwat Ghosh, Helix GTM Consulting.
 Part of the B2B Customer Success plugin. Related skills: upsell-and-expansion, onboarding-plan, qbr-prep, renewal-save-plan.

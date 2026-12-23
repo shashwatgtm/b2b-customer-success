@@ -1,4 +1,4 @@
-# GUARD Expansion Signal Model — Uplift Mode Reference
+# GUARD Expansion Signal Model: Uplift Mode Reference
 
 ## 4-Signal Expansion Framework
 
@@ -50,8 +50,8 @@ Calendar and contract events that create natural expansion moments:
 |-------|---------------|-----------------|---------------------|
 | 4/4 signals | Hot | All four signal types firing | Immediate expansion conversation with prepared business case |
 | 3/4 signals | Warm | Three of four present | Proactive outreach, build business case, identify decision-maker |
-| 2/4 signals | Developing | Two present | Nurture — reinforce value, seed expansion ideas in QBR |
-| 1/4 signals | Early | One signal only | Monitor — note signal, do not force the conversation |
+| 2/4 signals | Developing | Two present | Nurture: reinforce value, seed expansion ideas in QBR |
+| 1/4 signals | Early | One signal only | Monitor: note signal, do not force the conversation |
 | 0/4 signals | Not ready | None | Focus on value delivery and adoption first |
 
 ---
@@ -118,7 +118,7 @@ Sales provides CSM with:
 ## Conversation Guides
 
 ### Seeding Expansion (Light Touch)
-"I noticed your team has been using [feature X] heavily — that is great to see. Have you considered [advanced capability]? Some of our customers in similar situations have found it saves an additional [metric]."
+"I noticed your team has been using [feature X] heavily: that is great to see. Have you considered [advanced capability]? Some of our customers in similar situations have found it saves an additional [metric]."
 
 ### Usage-Based Expansion (Direct)
 "You are currently using [X%] of your [seats/credits/capacity]. Based on your growth trajectory, you will likely exceed your plan in the next [timeframe]. I want to make sure we get ahead of that so there is no disruption."

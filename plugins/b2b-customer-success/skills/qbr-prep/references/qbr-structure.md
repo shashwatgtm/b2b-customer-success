@@ -1,4 +1,4 @@
-# GUARD QBR/EBR Structure — Review Mode Reference
+# GUARD QBR/EBR Structure: Review Mode Reference
 
 ## 7-Section QBR Template
 
@@ -20,15 +20,15 @@ Every QBR follows this structure. Adapt depth based on account tier and audience
 ### Section 3: Product Adoption (1-2 slides / 1-2 paragraphs)
 - Feature utilization breakdown: what they use, what they don't
 - Usage trends: growing, stable, or declining (with context)
-- Identify the "hero feature" — the one driving the most value
-- Identify the "untapped feature" — the biggest stickiness or expansion opportunity
+- Identify the "hero feature", the one driving the most value
+- Identify the "untapped feature", the biggest stickiness or expansion opportunity
 - Benchmark against similar customers if data available (anonymized)
 
 ### Section 4: Support & Satisfaction (1 slide / 1 paragraph)
 - Ticket volume and resolution trends
 - CSAT/NPS scores with trajectory
 - Open escalations (if any) with status and timeline
-- Be transparent about issues — customers know when you are hiding problems
+- Be transparent about issues: customers know when you are hiding problems
 
 ### Section 5: Risk & Mitigation (1 slide / 1-2 paragraphs)
 - Proactive risk flags with proposed actions
@@ -86,4 +86,4 @@ Based on user request, produce:
 
 ## Time Budget Rule
 
-Total QBR prep should take under 30 minutes with this skill. If the CSM is spending more than 30 minutes, the skill is not doing its job. The skill replaces the data-gathering and structuring work — the CSM adds relationship context and judgment.
+Total QBR prep should take under 30 minutes with this skill. If the CSM is spending more than 30 minutes, the skill is not doing its job. The skill replaces the data-gathering and structuring work: the CSM adds relationship context and judgment.

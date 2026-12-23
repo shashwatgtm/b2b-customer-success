@@ -1,4 +1,4 @@
-# GUARD Onboarding Success Plan — Activate Mode Reference
+# GUARD Onboarding Success Plan: Activate Mode Reference
 
 ## 4-Phase, 90-Day Framework
 
@@ -84,7 +84,7 @@ Before the kickoff call, CSM should have answers to:
 | Why they bought (pain point, use case) | Sales notes | Ask customer at kickoff |
 | Who made the decision (economic buyer) | Sales notes | Ask Sales |
 | Who will use it (end users) | Sales notes | Ask customer at kickoff |
-| What was promised (features, timelines, SLAs) | Sales notes / proposal | Critical — must verify |
+| What was promised (features, timelines, SLAs) | Sales notes / proposal | Critical: must verify |
 | Competitive context (who else they evaluated) | Sales notes | Nice to have |
 | Success criteria (what does "working" look like) | Sales notes | Define at kickoff |
 | Timeline pressure (when do they need it live) | Sales notes | Ask customer at kickoff |
